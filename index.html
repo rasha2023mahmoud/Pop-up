@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pop-Up</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h3>Get discount</h3>
+      <button id="discount-btn">Get Discount</button>
+      <div class="popup hidden" id="popup">
+        <span id="close-popup">&times;</span>
+        <input
+          class="email-input"
+          id="email-input"
+          type="email"
+          placeholder="Enter your email"
+          required
+        />
+        <p id="result-text"></p>
+        <button class="btn" id="btn" type="submit">Submit</button>
+      </div>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
